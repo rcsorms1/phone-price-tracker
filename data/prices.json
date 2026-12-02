@@ -142855,8 +142855,386 @@
       "carrier": "LGU+",
       "type": "기변",
       "price": 890000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": -120000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": -50000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 390000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 450000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 420000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 490000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 330000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 480000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립7 FE",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 0
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립7 FE",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 190000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 880000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 1030000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 1800000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 1800000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 590000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 500000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "SKT",
+      "type": "이동",
+      "price": 1200000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "SKT",
+      "type": "기변",
+      "price": 1200000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "KT",
+      "type": "이동",
+      "price": -350000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "KT",
+      "type": "기변",
+      "price": -170000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 50000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 190000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 350000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 540000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 380000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 540000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 670000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 860000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 1180000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 1300000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 270000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 320000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 에어",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 270000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 에어",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 260000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "KT",
+      "type": "이동",
+      "price": 670000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "KT",
+      "type": "기변",
+      "price": 700000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": -350000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": -140000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": -50000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26+",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 150000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 150000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 S26 울트라",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 460000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 390000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "갤럭시 Z플립8",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 410000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 620000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 890000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 1150000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰18 프로맥스",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 1350000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 200000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 530000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 에어",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 330000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 에어",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 630000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "LGU+",
+      "type": "이동",
+      "price": 690000
+    },
+    {
+      "date": "2026-12-02",
+      "model": "아이폰17 프로",
+      "carrier": "LGU+",
+      "type": "기변",
+      "price": 890000
     }
   ],
-  "lastUpdated": "2026-11-30T21:36:24.805Z",
+  "lastUpdated": "2026-12-02T06:01:35.383Z",
   "source": "폰브라운"
 }
